@@ -171,6 +171,3 @@ Planned directions:
 - Add **RL fine-tuning** on top of the pretrained motion model.
 - Study the open-loop → closed-loop generalization gap directly, using the rollout ADE/FDE as the bridge metric.
 
-## License
-
-_Add a license (e.g. MIT) here._
